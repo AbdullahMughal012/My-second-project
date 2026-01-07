@@ -1,0 +1,138 @@
+/* Google Fonts Import */
+@import url('fonts.googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(circle, #2e0249, #000000); /* Deep Purple to Black */
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 400px;
+    height: auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05); /* Transparent White */
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    color: #fff;
+    font-size: 2em;
+    letter-spacing: 1px;
+}
+
+.header p {
+    color: #a29bfe; /* Light Purple */
+    font-size: 0.9em;
+}
+
+.input-group {
+    position: relative;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #574b90;
+    outline: none;
+    color: #fff;
+    font-size: 1em;
+    transition: 0.5s;
+}
+
+.input-group i {
+    position: absolute;
+    left: 5px;
+    top: 12px;
+    color: #a29bfe;
+}
+
+.input-group label {
+    position: absolute;
+    left: 35px;
+    top: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    transition: 0.5s;
+    pointer-events: none;
+}
+
+/* Animation for Input Focus */
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+    top: -15px;
+    left: 5px;
+    color: #a29bfe;
+    font-size: 0.8em;
+}
+
+.input-group input:focus {
+    border-bottom: 2px solid #fff;
+}
+
+.btn-login {
+    width: 100%;
+    height: 45px;
+    margin-top: 35px;
+    background: #6c5ce7; /* Vibrant Purple */
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1em;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(108, 92, 231, 0.4);
+}
+
+.btn-login:hover {
+    background: #fff;
+    color: #2e0249;
+    transform: scale(1.05);
+}
+
+.footer-text {
+    text-align: center;
+    color: #fff;
+    margin-top: 20px;
+    font-size: 0.85em;
+}
+
+.footer-text a {
+    color: #a29bfe;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}
